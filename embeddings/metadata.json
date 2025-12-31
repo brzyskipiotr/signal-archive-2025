@@ -1,0 +1,36 @@
+{
+  "project": "signal-archive-2025",
+  "description": "Semantic signal embeddings for research purposes",
+  "created": "2025-12-31T14:13:25.874184Z",
+  "encoder": {
+    "method": "sentence-transformers",
+    "model": "all-MiniLM-L6-v2"
+  },
+  "embeddings": {
+    "message": {
+      "shape": [
+        384
+      ],
+      "dtype": "float32",
+      "norm": 1.0,
+      "text_length": 78
+    },
+    "contact": {
+      "shape": [
+        384
+      ],
+      "dtype": "float32",
+      "norm": 0.9999999403953552,
+      "text_length": 21
+    },
+    "context": {
+      "shape": [
+        384
+      ],
+      "dtype": "float32",
+      "norm": 1.0,
+      "text_length": 107
+    }
+  },
+  "version": "1.0.0"
+}
